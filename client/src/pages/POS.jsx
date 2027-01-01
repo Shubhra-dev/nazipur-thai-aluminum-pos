@@ -125,7 +125,7 @@ function POS() {
       status,
       shop_name: "নজিপুর থাই অ্যালুমিনিয়াম এন্ড গ্লাস",
       shop_address: "নজিপুর, পত্নীতলা, নওগাঁ",
-      shop_phone: "01XXXXXXXXX",
+      shop_phone: "01712-551668",
       customer_name: customer.name || "",
       customer_phone: customer.phone || "",
       customer_address: customer.address || "",
